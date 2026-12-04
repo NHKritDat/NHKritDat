@@ -21,4 +21,6 @@ Everything else (typing banner, badges, stats cards, tech icons) is an image fro
 
 - The waka bot commits directly to `main`, so local clones fall behind quickly. Pull before editing and rebase before pushing.
 - Trigger a workflow manually with `gh workflow run waka-readme.yml` or `gh workflow run packman.yml`.
-- README layout follows a pattern: sections separated by a bare `###` line, and icon rows made of devicon `<img height="40">` tags separated by `<img width="12" />` spacers. GitHub strips `<style>` and most inline CSS, so layout relies on HTML attributes such as `align`, `width` and `height`.
+- The README is bilingual and aimed at recruiters: headings are `English · Tiếng Việt`, and each description has an **EN** and a **VI** paragraph. Change both together.
+- Tech icons come from `skillicons.dev` (one image per row). Do not use devicon through jsDelivr: the package exceeds its 50 MB limit, so some icons return 403.
+- Stats cards and the typing banner use `<picture>` with separate dark (`A371F7`) and light (`8054B3`) URLs; change both sources and the `<img>` fallback. Write commas in these URLs as `%2C`, because GitHub cuts `srcset` URLs at a literal comma. GitHub strips `<style>` and most inline CSS, so layout relies on HTML attributes such as `align`, `width` and `height`.
