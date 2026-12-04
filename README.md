@@ -184,13 +184,12 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 24 October 2026 - To: 31 October 2026
+From: 26 November 2026 - To: 03 December 2026
 
-Ruby             4 hrs 59 mins         ██████████████▓░░░░░░░░░░   59.11 %
-ERB              1 hr 40 mins          █████░░░░░░░░░░░░░░░░░░░░   19.81 %
-Markdown         50 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.93 %
-JavaScript       18 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.70 %
-Other            16 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.28 %
+Markdown         4 hrs 27 mins         ███████████▓░░░░░░░░░░░░░   47.30 %
+Ruby             2 hrs 4 mins          █████▓░░░░░░░░░░░░░░░░░░░   22.04 %
+ERB              56 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.97 %
+Other            35 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.19 %
 ```
 
 <!--END_SECTION:waka-->
