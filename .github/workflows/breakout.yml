@@ -1,0 +1,52 @@
+name: Generate breakout animation
+
+on:
+  schedule: # execute every 12 hours
+    - cron: "0 */12 * * *"
+
+  workflow_dispatch:
+
+  push:
+    branches:
+    - main
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      # Each run with custom colors writes a single custom.svg, so run once per theme.
+      - name: generate dark breakout SVG
+        uses: cyprieng/github-breakout@v1
+        with:
+          github_username: ${{ github.repository_owner }}
+          output_path: build/dark
+          bricks_colors: "#151B23,#3B2763,#5B3E9E,#8054B3,#B48CFF"
+          paddle_color: "#A371F7"
+          ball_color: "#E2D4FF"
+
+      - name: generate light breakout SVG
+        uses: cyprieng/github-breakout@v1
+        with:
+          github_username: ${{ github.repository_owner }}
+          output_path: build/light
+          bricks_colors: "#EBEDF0,#E2D4F7,#C3A6EE,#9A6FD8,#6B3FA8"
+          paddle_color: "#8054B3"
+          ball_color: "#6B3FA8"
+
+      - name: collect SVGs
+        run: |
+          mkdir -p dist
+          mv build/dark/custom.svg dist/breakout-dark.svg
+          mv build/light/custom.svg dist/breakout-light.svg
+
+      - name: push breakout SVGs to the output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
