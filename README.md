@@ -109,21 +109,20 @@
 
 ###
 
-### ⏱ This week I coded in · Tuần này tôi viết
+### ⏱ Coding time · Thời gian code
 
-<!--START_SECTION:waka-->
+<div align="center">
+  <a href="https://wakatime.com/@0031843a-18a0-4fd3-90ae-865b2396a61d"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwakatime.com%2Fapi%2Fv1%2Fusers%2F0031843a-18a0-4fd3-90ae-865b2396a61d%2Fstats&amp;query=%24.data.human_readable_total_including_other_language&amp;label=Total%20coding%20time&amp;logo=wakatime&amp;logoColor=white&amp;labelColor=8054B3&amp;color=A371F7&amp;style=for-the-badge&amp;cacheSeconds=86400" height="28" alt="Total coding time on WakaTime" /></a>
+  <br><br>
+  <a href="https://wakatime.com/@0031843a-18a0-4fd3-90ae-865b2396a61d">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-omega-seven-10.vercel.app/api/wakatime?username=0031843a-18a0-4fd3-90ae-865b2396a61d&langs_count=6&hide=Markdown%2CJSON%2COther%2CYAML&hide_border=true&bg_color=00000000&custom_title=WakaTime%20%C2%B7%20All%20time&title_color=A371F7&icon_color=A371F7&text_color=C9D1D9">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-omega-seven-10.vercel.app/api/wakatime?username=0031843a-18a0-4fd3-90ae-865b2396a61d&langs_count=6&hide=Markdown%2CJSON%2COther%2CYAML&hide_border=true&bg_color=00000000&custom_title=WakaTime%20%C2%B7%20All%20time&title_color=8054B3&icon_color=8054B3&text_color=57606A">
+      <img src="https://github-readme-stats-omega-seven-10.vercel.app/api/wakatime?username=0031843a-18a0-4fd3-90ae-865b2396a61d&langs_count=6&hide=Markdown%2CJSON%2COther%2CYAML&hide_border=true&bg_color=00000000&custom_title=WakaTime%20%C2%B7%20All%20time&title_color=8054B3&icon_color=8054B3&text_color=57606A" height="180" alt="WakaTime languages, all time" />
+    </picture>
+  </a>
+</div>
 
-```txt
-From: 28 November 2026 - To: 05 December 2026
-
-Ruby             1 hr 31 mins          ████▒░░░░░░░░░░░░░░░░░░░░   16.88 %
-YAML             51 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.44 %
-ERB              47 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   08.76 %
-Bash             33 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.10 %
-JSON             16 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.12 %
-```
-
-<!--END_SECTION:waka-->
 
 ###
 
